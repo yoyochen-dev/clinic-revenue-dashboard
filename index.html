@@ -1101,6 +1101,11 @@ async function init({ forceNetwork = false } = {}) {
         // 10/23 四院停診；10/24 台北、新竹、台中停診，高雄照常。
         sessions: { tp:136, hc:75, kh:86, tc:46 },
         workdays: { tp:23, hc:23, kh:24, tc:23 }
+      },
+      11: {
+        // 2026/11/30 月底結算快照。
+        sessions: { tp:138, hc:70, kh:67, tc:48 },
+        workdays: { tp:25, hc:25, kh:25, tc:25 }
       }
     };
     Object.entries(finalizedMonths).forEach(([monthText, snapshot]) => {
